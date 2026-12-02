@@ -6,6 +6,7 @@ Class tools for FS110. Each is a static page in its own folder: no build step, n
 |---|---|
 | [`bones/`](bones/) | Reasoning from Bones. A 75-minute class on one question, how do you know?, worked through dinosaur cases on a balance: two hypotheses, a prediction, evidence dealt a card at a time. |
 | [`sauropod/`](sauropod/) | Sauropod neck posture. Drag a sauropod's head, heart and body and watch blood pressure, heart size and energy cost respond. |
+| [`sauropod/giants/`](sauropod/giants/) | Sauropods. A lecture deck in four parts (origins and body plans, Mesozoic plants and diet, giant size, nests, tracks and physiology), almost all pictures: the papers' own figures and whole-animal restorations from Wikimedia Commons. Each part ends on a synthesis slide, one thumbnail per line of evidence, then the point. Papers in `sauropod/papers/` (gitignored). |
 | [`tanis/`](tanis/) | Tanis fact cards. A balance for an evidence activity: students hold numbered fact cards, you add each by number, and the room places it on one of two typed-in hypotheses. Also prints the cards (`cards.tex`). |
 | [`stats/`](stats/) | Stats. A short quiz (two kids, a rare disease, three doors), then one manipulable picture for each: sample families under two different clues, drag the disease rarity and test accuracy, play Monty Hall with a host who knows or doesn't. |
 | [`infernogallus/`](infernogallus/) | Dissecting a paper. A 50-minute lecture deck on one paper (the Infernogallus fruit-eater). Nine claims, each run as claim, evidence, alternatives, test, and a room vote on how sure. Ends with every claim sorted on one line. |
@@ -44,6 +45,7 @@ node maniraptora/alvarez/tests/data.test.js
 JSDOM=/path/to/node_modules/jsdom node maniraptora/alvarez/tests/deck.smoke.js
 JSDOM=/path/to/node_modules/jsdom node maniraptora/pennaraptora/tests/deck.smoke.js
 JSDOM=/path/to/node_modules/jsdom node bones/tests/deck.smoke.js
+JSDOM=/path/to/node_modules/jsdom node sauropod/giants/tests/deck.smoke.js
 ```
 
 The last needs jsdom, which isn't shipped here.

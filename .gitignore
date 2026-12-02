@@ -11,6 +11,9 @@ abelisaurs/papers/
 # Spinosaur reference papers stay local.
 spinos/papers/
 
+# Sauropod reference papers stay local.
+sauropod/papers/
+
 # Maniraptoran reference papers stay local.
 maniraptora/*/papers/
 
