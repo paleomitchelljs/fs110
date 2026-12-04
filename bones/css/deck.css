@@ -316,6 +316,8 @@ body:not(.answers) .ans-only { display: none !important; }
 #answers .slash { opacity: 0; }
 #answers[aria-pressed="true"] .slash { opacity: 1; }
 #theme .solid { fill: currentColor; stroke: none; }
+#fsbtn .fs-out, #fsbtn.on .fs-in { display: none; }
+#fsbtn.on .fs-out { display: inline; }
 #reset.armed { background: var(--critical); color: #fff; }
 .dots { display: flex; }
 .ctl .dots button { width: 17px; }

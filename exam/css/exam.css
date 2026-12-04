@@ -75,6 +75,8 @@ svg .solid { fill: currentColor; stroke: none; }
 .ctl svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 #clockbtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1a1405; }
 #theme .solid { fill: currentColor; stroke: none; }
+#fsbtn .fs-out, #fsbtn.on .fs-in { display: none; }
+#fsbtn.on .fs-out { display: inline; }
 #reset.armed { background: var(--critical); color: #fff; }
 .dots { display: flex; }
 .ctl .dots button { width: 17px; }

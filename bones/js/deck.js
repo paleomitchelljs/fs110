@@ -305,6 +305,22 @@
   }
 
   /* ---------- input ---------- */
+  /* Full screen (button or F). Safari before 16.4 has only the webkit names; a phone that
+   * cannot go full screen at all (iPhone) gets no button. Esc leaves, as the browser decides. */
+  const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const fsOK = () => !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  function toggleFull() {
+    const d = document.documentElement;
+    if (fsEl()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+    else if (fsOK()) { const r = (d.requestFullscreen || d.webkitRequestFullscreen).call(d); if (r && r.catch) r.catch(() => {}); }
+  }
+  function syncFull() {
+    const b = $('#fsbtn'); if (!b) return;
+    const on = !!fsEl();
+    b.hidden = !fsOK(); b.classList.toggle('on', on);
+    b.title = on ? 'Leave full screen (F, Esc)' : 'Full screen (F)';
+    b.setAttribute('aria-label', on ? 'Leave full screen' : 'Full screen');
+  }
   let blank = false;
   function setBlank(v) { blank = v; $('#blank').hidden = !v; }
   function keys() {
@@ -326,6 +342,7 @@
       else if (lower === 't') { S.theme = isDark() ? 'light' : 'dark'; syncBar(); emit('theme'); Deck.save(); }
       else if (lower === 'b' || k === '.') setBlank(true);
       else if (lower === 'c') { S.clock = !S.clock; syncBar(); tick(); Deck.save(); }
+      else if (lower === 'f') toggleFull();
       else if (k === '?' || lower === 'h') $('#helpbox').hidden = !$('#helpbox').hidden;
       else if (k === 'Escape') $('#helpbox').hidden = true;
       else return;
@@ -343,10 +360,14 @@
       else if (b.id === 'extras') setFlag('extras', !S.extras);
       else if (b.id === 'theme') { S.theme = isDark() ? 'light' : 'dark'; syncBar(); emit('theme'); Deck.save(); }
       else if (b.id === 'clockbtn') { S.clock = !S.clock; syncBar(); tick(); Deck.save(); }
+      else if (b.id === 'fsbtn') toggleFull();
       else if (b.id === 'reset') reset(b);
       else if (b.id === 'help') $('#helpbox').hidden = !$('#helpbox').hidden;
     });
     $('#helpbox').addEventListener('click', () => { $('#helpbox').hidden = true; });
+    document.addEventListener('fullscreenchange', syncFull);
+    document.addEventListener('webkitfullscreenchange', syncFull);
+    syncFull();
     $('#blank').addEventListener('click', () => setBlank(false));
     eyeEl.addEventListener('click', () => setFlag('answers', true));
 
