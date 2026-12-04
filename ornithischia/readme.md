@@ -1,6 +1,6 @@
 # Ornithischians
 
-A lecture deck on ornithischian dinosaurs, one group at a time, for about four class sessions: the overview and the small groups (heterodontosaurs, small bipeds, pachycephalosaurs), thyreophorans, ornithopods and hadrosaurs, and ceratopsians. The slides carry almost no text. Each slide shows the papers' own figures, whole-animal restorations and specimen photos from Wikimedia Commons, or PhyloPic silhouettes, with a one-line caption naming the source. Each group ends on a synthesis slide: one card per line of evidence, tagged *anatomy*, *diversity*, *ecology* or *behaviour*, then the take-away for that group. The last slide gives each group's take-away in one line. What to say goes in this readme, not on the slides.
+A lecture deck on ornithischian dinosaurs, one group at a time, for about four class sessions: the overview and the small groups (heterodontosaurs, small bipeds, pachycephalosaurs), thyreophorans, ornithopods and hadrosaurs, and ceratopsians. The slides carry almost no text. Each slide shows the papers' own figures, whole-animal restorations and specimen photos from Wikimedia Commons, or PhyloPic silhouettes, with a one-line caption naming the source. Five groups (pachycephalosaurs, stegosaurs, ankylosaurs, hadrosaurs, ceratopsians) end on a synthesis slide: one card per independent line of evidence (structure, models, injuries, isotopes, growth…), all pointing at one conclusion. A synthesis appears only where separate lines really converge; the overview and heterodontosaurs have none. The last slide gives each group's take-away in one line. What to say goes in this readme, not on the slides.
 
 Open `index.html`. Keys: → or space for next, ← for back, `[` `]` for previous/next topic, L for level (1 condensed, 2 adds the extra slides, 3 the same as 2 for now), T for theme, B to blank the screen, C for the clock.
 
@@ -8,22 +8,20 @@ Engine copied from `../sauropod/giants` (deck.js and the util, intro, walk, fact
 
 ## Order
 
-1. **The bird-hipped dinosaurs** (~1 session). Hip and beak · family tree (built in four steps) · eight body plans · origin (silesaurs?) · time and place (level 2) · chewing · four legs, three times · scales and filaments · eggs and growth (level 2) · synthesis. Then the small groups: **heterodontosaurs** (tree, *Heterodontosaurus*, teeth, *Tianyulong*, synthesis), **small bipeds** (level 2), **pachycephalosaurs** (tree, four genera, growing a dome, dome structure, wounds, synthesis).
+1. **The bird-hipped dinosaurs** (~1 session). Hip and beak · family tree (built in four steps) · eight body plans · origin (silesaurs?) · time and place (level 2) · chewing · four legs, three times · scales and filaments · eggs and growth (level 2). Then the small groups: **heterodontosaurs** (tree, *Heterodontosaurus*, teeth, *Tianyulong*), **small bipeds** (level 2), **pachycephalosaurs** (tree, four genera, growing a dome, dome structure, wounds, synthesis).
 2. **Thyreophorans** (~1 session). Tree · early armour · **stegosaurs** (four genera, Sophie, plates, thagomizer, synthesis) · **ankylosaurs** (six genera, *Borealopelta*, countershading, last meal, nose, tail club, building a club, *Zuul*, feeding height (level 2), synthesis).
 3. **Ornithopods and hadrosaurs** (~1 session). Tree · six ornithopods · *Iguanodon* · *Tenontosaurus* as prey (level 2) · eight hadrosaurs · dental battery · diet · crests · mummies · Dakota · making a mummy · *Maiasaura* · fed at the nest? · herds · migration? · Arctic residents · farthest north (level 2) · synthesis.
 4. **Ceratopsians** (~1 session). Tree · four early ceratopsians · *Psittacosaurus* · *Psittacosaurus* as prey (level 2) · babysitter? · *Protoceratops* frills · nest of young (level 2) · eight ceratopsids · horns and frills · Laramidia (level 2) · slicing jaws · why ornaments? · horn fights · growing horns · mass deaths · tracks · synthesis. Then one line per group.
 
-71 slides at level 1, 80 at level 2.
+69 slides at level 1, 78 at level 2.
 
 ## Take-aways, one per group
 
-- **Ornithischia**: beaked plant-eaters that kept reinventing the same tools: chewing, four legs, display.
-- **Heterodontosaurs**: small, fuzzy, early; a tooth kit for plants long before the big herbivores.
 - **Pachycephalosaurs**: the dome was a weapon used on each other, grown only as adults.
 - **Stegosaurs**: plates to be seen, spikes to hit predators.
 - **Ankylosaurs**: armour against predators, clubs used on rivals.
-- **Hadrosaurs**: chewing specialists that grew up fast in colonies and stayed put, even in the Arctic.
-- **Ceratopsians**: horns and frills were social signals and weapons, in animals that lived in herds.
+- **Hadrosaurs**: residents, not long-distance migrants, even through the polar winter (isotopes, strontium, Arctic babies, incubation time).
+- **Ceratopsians**: not species labels; horns and frills were adult signals and weapons used on rivals.
 
 ## Rebuilding
 
@@ -116,13 +114,11 @@ Slide ids are in brackets.
 - [quad] Maidment & Barrett: quadrupedality arose at least three times (thyreophorans, ornithopods, ceratopsians), and each group solved it with different muscle arrangements. Convergent shape does not mean the same function.
 - [fuzz] *Kulindadromeus* has scales on the legs and tail and filaments, some grouped at the base, on the body. With *Tianyulong* and *Psittacosaurus* bristles, Godefroit et al. argue filaments may go back to the base of Dinosauria. Not every ornithischian need have had them.
 - [growth] (level 2) Chapelle et al. 2025 summarise what is known of eggs and growth for each group. Knell et al.: how to detect sexual selection in fossils (positive allometry, late growth, no survival use).
-- [synth-orn] The point: one radiation of plant-eaters that repeatedly evolved chewing, quadrupedality and display.
 
 **Heterodontosaurs**
 - [het] Three kinds of teeth: a beak at the front, canine-like tusks, chisel cheek teeth. Small: under 2 m.
 - [het-teeth] Sereno: tooth-to-tooth wear and a rotating lower jaw show chewing; his verdict is "predominantly or exclusively herbivores" despite the tusks. Small simple-toothed forms in the north, deep-crowned in the south.
 - [tianyulong] Long filaments down the back and tail. The group lasted about 100 My.
-- [synth-het] The point: the ornithischian plant-eating toolkit (beak, chewing teeth) was already present in small early animals.
 
 **Small bipeds** (level 2)
 - [bipeds] Many small fast neornithischians. *Oryctodromeus* was found as an adult with two juveniles in a burrow (Varricchio et al. 2007; not in the folder, the drawing is from Commons): digging and some parental care.
@@ -132,7 +128,7 @@ Slide ids are in brackets.
 - [dracorex] Horner & Goodwin: the spiky flat-headed "*Dracorex*" and "*Stygimoloch*" are young *Pachycephalosaurus*; the spikes shrink and the dome grows. Fewer species than once named.
 - [dome] Snively & Theodor: dense bone over a spongy layer, in line with impact; the head-butting duiker is the closest living match. The models say a strike was survivable.
 - [wounds] Peterson et al.: 22% of domes have lesions, clustered at the top, as expected from butting. Flat-headed skulls (juveniles or females) have none.
-- [synth-pac] The point: the dome was used, and used on each other.
+- [synth-pac] Four separate lines meet: growth (only adults have domes), structure (built like a living head-butter's), models (a strike is survivable) and injuries (where domes would meet, never on flat heads). Any one alone is weak; together they say the dome was used, on each other.
 
 **Thyreophorans**
 - [early-armour] Early thyreophorans are small, with rows of osteoderms. *Scelidosaurus* shows skin and armour together.
@@ -140,7 +136,7 @@ Slide ids are in brackets.
 - [sophie] The most complete *Stegosaurus*. Use it to point out the low head, short forelimbs, plates in two staggered rows.
 - [plates] Plates are thin with channels for vessels (so possibly heat exchange, an older idea), but Saitta's quarry has two distinct shapes with no in-betweens, at least five animals buried together; he reads them as male and female. Contested; a good place to ask what else could make two shapes (two species, two ages).
 - [thago] Mallison's model of *Kentrosaurus*: the tail could slash, puncture, and break ribs or facial bones. Carpenter's figure: an *Allosaurus* bone with damage matching a spike (Carpenter et al. 2005; McWhinney et al. 2001 have the healed tail spikes).
-- [synth-stego] The point: plates for display, spikes for defence.
+- [synth-stego] Two conclusions, each from two lines. Plates: too thin and vascular to be armour, and they come in two discrete shapes, so display. Spikes: a mechanical model says they could break bone, and an *Allosaurus* bone has the matching hole, so defence.
 - [ankys] Three groups: polacanthids (spiky), nodosaurids (shoulder spikes, no club), ankylosaurids (tail club).
 - [boreal] *Borealopelta* was found in marine rock: the carcass floated out to sea. Armour, keratin and skin in place.
 - [colour] Brown et al. 2017: melanin residues; darker above, lighter below. Living big herbivores with no predators are not countershaded, so even a big armoured animal was still hunted. The colour inference has critics (the melanin breakdown products could come from the sediment).
@@ -150,7 +146,7 @@ Slide ids are in brackets.
 - [club-steps] Arbour & Currie 2015: the handle (stiff, overlapping tail vertebrae) came first, by ~122 Ma in *Liaoningosaurus*; the knob came later, first in Campanian Asia (*Pinacosaurus*). Knobs then grew from ~15 cm to ~60 cm wide by the latest Cretaceous. A weapon assembled in steps, not all at once.
 - [zuul] Arbour et al. 2022: *Zuul*'s damaged armour is on the flanks near the hips, where a rival's swung club would land. The club also grows late, and its size varies a lot: both point to sexual selection. It could still be used on a predator.
 - [niches] (level 2) Mallon & Anderson: six to eight big herbivores lived together in Dinosaur Park; skull shape suggests they fed at different heights, ankylosaurs lowest.
-- [synth-anky] The point: two pressures, predators (armour, countershading) and rivals (clubs).
+- [synth-anky] Countershading is the key card: armour alone doesn't prove predators mattered, but camouflage on a 1.3 t armoured animal does. The club could break bone (model), yet the injuries we find are on the flanks of other ankylosaurs, where a rival's club lands. Two pressures: predators and rivals.
 
 **Ornithopods and hadrosaurs**
 - [orps] From small bipeds to big part-time quadrupeds.
@@ -169,7 +165,7 @@ Slide ids are in brackets.
 - [migrate] Fricke et al.: hadrosaur isotopes differ by site, so they did not migrate far enough to blur local signals. Terrill et al.: strontium in one hadrosaur's 17 teeth shows movement of at least ~80 km, like elephants, not continent-scale.
 - [arctic] Druckenmiller et al.: babies at 80–85°N with ~4 months of winter dark. 70% of the families there have perinatal remains. Incubation was long (~6 months for hadrosaurs), so there was no time to hatch and then walk south before winter: year-round residents.
 - [axel] (level 2) Vavrek et al.: the northernmost dinosaur bone, on an island cut off by seaways, so no migration route.
-- [synth-hadro] The point: chewing specialists, fast growth, colonies and care, short-range movement, even in the polar dark.
+- [synth-hadro] One question, four independent methods. Oxygen and carbon isotopes keep upland and coastal populations distinct; strontium in one animal's teeth shows ~80 km of movement; hatchlings at 80–85°N with months-long incubation leave no window to walk south before winter; and the farthest-north bone sat on land cut off by sea. All four say residents, not long-distance migrants.
 
 **Ceratopsians**
 - [early-cer] Small, mostly bipedal at first; frills start small.
@@ -187,7 +183,7 @@ Slide ids are in brackets.
 - [trike-growth] Horns curve back in juveniles and forward in adults; the frill edge changes late.
 - [bonebeds] Chiba et al.: *Centrosaurus* is known from dozens of single-species bonebeds, read as herds drowned in floods. Fanti et al.: a *Pachyrhinosaurus*-dominated bed (88% ceratopsian) with mixed ages.
 - [tracks] Bell et al. 2025: ceratopsid tracks dominate the site, evenly spaced and parallel: walking together. There is also a possible ankylosaur track.
-- [synth-cer] The point: ornaments for signalling and fighting, in animals that lived in herds.
+- [synth-cer] What were horns and frills for? Not telling species apart: species living side by side are no more different than others (Knapp). They appear late and change with maturity (Hone; *Triceratops* growth series), as sexual signals do, and the frill carries injuries where locked horns would strike (Farke). Herding is a separate question, left on its own slides (bonebeds, tracks).
 
 ## Gaps worth filling
 

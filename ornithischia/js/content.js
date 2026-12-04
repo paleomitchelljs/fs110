@@ -112,8 +112,8 @@
     ]),
 
     grid('bodyplans', 'Body plans', 1, 3, 'Body plans', G8, [
-      ['td-scelidosaurus.jpg', '*Early thyreophoran* · _Scelidosaurus_ · ' + TD],
       ['td-heterodontosaurus.jpg', '*Heterodontosaur* · _Heterodontosaurus_ · ' + TD],
+      ['td-scelidosaurus.jpg', '*Early thyreophoran* · _Scelidosaurus_ · ' + TD],
       ['td-stegosaurus.jpg', '*Stegosaur* · _Stegosaurus_ · ' + TD],
       ['td-ankylosaurus.jpg', '*Ankylosaur* · _Ankylosaurus_ · ' + TD],
       ['td-hypsilophodon.jpg', '*Small biped* · _Hypsilophodon_ · ' + TD],
@@ -153,17 +153,6 @@
       [V('cha20-fig1.jpg', 'What is known of eggs, nests and growth in each dinosaur group · Chapelle et al. 2025 Fig 1', 0)],
       [V('knell12-fig1.jpg', 'Exaggerated structures: frills, horns, crests, domes · Knell et al. 2012 Fig 1', 1)]),
 
-    slide('synth-orn', 'Ornithischia: synthesis', 1, 4, 'Synthesis', [
-      at(FULL, synth([
-        S('pelvis-orn.jpg', '*Anatomy* · backward pubis, predentary beak'),
-        S('nor22-fig7.jpg', '*Diversity* · roots in the Triassic, maybe with silesaurs · Norman 2022', [0, 0, 1, 0.36]),
-        S('nab16-fig9.jpg', '*Ecology* · chewing plant-eaters, strong back bite evolved twice · Nabavizadeh 2016'),
-        S('mb12-fig1.jpg', '*Anatomy* · four legs, three separate times · Maidment & Barrett 2012'),
-        S('god14-fig2.jpg', '*Anatomy* · scales and filaments · Godefroit 2014'),
-        S('knell12-fig1.jpg', '*Behaviour* · frills, horns, domes: signals · Knell 2012')
-      ], 'Beaked plant-eaters that kept reinventing the same tools: *chewing*, *four legs*, *display*', 3))
-    ]),
-
     /* ---------------------------------------------------------- heterodontosaurs */
     where('w-het', 'Heterodontosaurs', 'Heterodontosaurs'),
 
@@ -187,15 +176,6 @@
         ['tusks', 'yet the wear says plants: “predominantly or exclusively herbivores”', 2],
         ['filaments', 'on _Tianyulong_, far from birds on the tree', 2]
       ], [2]))
-    ]),
-
-    slide('synth-het', 'Heterodontosaurs: synthesis', 1, 3, 'Synthesis', [
-      at(FULL, synth([
-        S('ser12-fig57.jpg', '*Anatomy* · beak, tusks, chewing teeth · Sereno 2012'),
-        S('ser12-fig107.jpg', '*Diversity* · small; ~100 My, north and south · Sereno 2012'),
-        S('ser12-fig106.jpg', '*Ecology* · tooth-to-tooth wear: plant-eaters · Sereno 2012'),
-        S('tianyulong-fossil.jpg', '*Anatomy* · bristles on _Tianyulong_ · Chen')
-      ], 'Small, fuzzy, early: a *tooth kit for plants* long before the big herbivores', 4))
     ]),
 
     /* ---------------------------------------------------------- small bipeds */
@@ -234,10 +214,10 @@
 
     slide('synth-pac', 'Pachycephalosaurs: synthesis', 1, 4, 'Synthesis', [
       at(FULL, synth([
-        S('hg09-fig3.jpg', '*Diversity* · fewer species: growth stages renamed · Horner & Goodwin 2009'),
-        S('sni11-fig1.jpg', '*Anatomy* · dense dome, like a head-butting duiker · Snively & Theodor 2011'),
-        S('sni11-fig12.jpg', '*Anatomy* · stress models: survivable strikes · Snively & Theodor 2011'),
-        S('pet13-fig5.jpg', '*Behaviour* · injuries at the apex, adults only · Peterson 2013')
+        S('hg09-fig3.jpg', '*Growth* · domes come late: flat heads are young · Horner 2009'),
+        S('sni11-fig1.jpg', '*Structure* · dense dome, like a head-butting duiker · Snively 2011'),
+        S('sni11-fig12.jpg', '*Model* · a head-on strike is survivable · Snively 2011'),
+        S('pet13-fig5.jpg', '*Injuries* · at the dome top; none on flat heads · Peterson 2013')
       ], 'The dome was a *weapon used on each other*, grown only as adults', 4))
     ]),
 
@@ -280,13 +260,11 @@
 
     slide('synth-stego', 'Stegosaurs: synthesis', 1, 4, 'Synthesis', [
       at(FULL, synth([
-        S('td-stegosaurus.jpg', '*Anatomy* · plates and spikes on a low-headed browser · TotalDino'),
-        S('mai15-fig1.jpg', '*Diversity* · Jurassic, worldwide; gone early in the Cretaceous · Maidment 2015', [0, 0, 1, 0.45]),
-        S('sai15-fig1.jpg', '*Behaviour* · two plate shapes: display, maybe two sexes · Saitta 2015'),
-        S('mal11-fig2.jpg', '*Behaviour* · spikes as a weapon against predators · Mallison 2011'),
-        S('nab16-fig10.jpg', '*Ecology* · weak bite, soft low plants · Nabavizadeh 2016', [0, 0.33, 1, 0.67]),
-        S('thagomizer-carpenter.jpg', '*Behaviour* · damage to _Allosaurus_ · Carpenter')
-      ], 'Plates to be *seen*, spikes to *hit* predators', 3))
+        S('sai15-fig3.jpg', '*Structure* · thin plates full of vessels: poor armour · Saitta 2015'),
+        S('sai15-fig1.jpg', '*Variation* · two plate shapes, no in-betweens · Saitta 2015'),
+        S('mal11-fig2.jpg', '*Model* · a swung spike punctures and breaks bone · Mallison 2011'),
+        S('thagomizer-carpenter.jpg', '*Injury* · an _Allosaurus_ bone with a spike-shaped hole · Carpenter')
+      ], 'Plates to be *seen*, spikes to *hit* predators', 4))
     ]),
 
     /* ---------------------------------------------------------- ankylosaurs */
@@ -358,12 +336,10 @@
     slide('synth-anky', 'Ankylosaurs: synthesis', 1, 4, 'Synthesis', [
       at(FULL, synth([
         S('bro17-fig2.jpg', '*Anatomy* · armour and horn over the whole body · Brown 2017', [0, 0, 1, 0.68]),
-        S('bou18-fig1.jpg', '*Anatomy* · looping nose: heat and water saved · Bourke 2018'),
-        S('bro20-fig2.jpg', '*Ecology* · picky fern-eater, near the ground · Brown 2020'),
-        S('bro17-fig4.jpg', '*Ecology* · countershaded at 1.3 t: still hunted · Brown 2017'),
-        S('arb09-fig1.jpg', '*Anatomy* · a club that could break bone · Arbour 2009'),
-        S('arb22-fig1.jpg', '*Behaviour* · flank injuries: clubbing each other · Arbour 2022')
-      ], 'Armour against *predators*, clubs used on *rivals*', 3))
+        S('bro17-fig4.jpg', '*Colour* · countershaded at 1.3 t: still hunted · Brown 2017'),
+        S('arb09-fig1.jpg', '*Model* · big knobs hit hard enough to break bone · Arbour 2009'),
+        S('arb22-fig1.jpg', '*Injuries* · broken armour on the flanks, where a rival\'s club lands · Arbour 2022')
+      ], 'Armour against *predators*, clubs used on *rivals*', 4))
     ]),
 
     /* ================================================================ 3 ORNITHOPODS */
@@ -482,15 +458,12 @@
 
     slide('synth-hadro', 'Hadrosaurs: synthesis', 1, 4, 'Synthesis', [
       at(FULL, synth([
-        S('mal14-fig9.jpg', '*Anatomy* · a grinding dental battery · Mallon 2014'),
-        S('far13-fig11.jpg', '*Anatomy* · crests with air tubes: sound and display · Farke 2013'),
-        S('chin17-fig2.jpg', '*Ecology* · leaves, rotten wood, even crabs · Chin 2017'),
-        S('woo15-fig2.jpg', '*Ecology* · fast growth, heavy losses young · Woodward 2015'),
-        S('bert-fig4.jpg', '*Behaviour* · nestlings that needed care · Bert 2025'),
-        S('paik20-fig7.jpg', '*Behaviour* · walked in groups · Paik 2020'),
-        S('ter20-fig2.jpg', '*Behaviour* · moved tens, not thousands, of km · Terrill 2020'),
-        S('dru21-fig5.jpg', '*Ecology* · nested in the Arctic, year-round · Druckenmiller 2021')
-      ], '*Chewing* specialists that grew up fast in *colonies* and stayed put, even in the Arctic', 4))
+        S('fri09-fig7.jpg', '*Isotopes* · upland and coast stay distinct · Fricke 2009'),
+        S('ter20-fig2.jpg', '*Strontium* · one animal, ~80 km · Terrill 2020'),
+        S('dru21-fig2.jpg', '*Babies* · hatchlings at 80–85°N · Druckenmiller 2021'),
+        S('dru21-fig5.jpg', '*Timing* · too slow to hatch and leave · Druckenmiller 2021'),
+        S('vav14-fig4.jpg', '*Geography* · on land cut off by sea · Vavrek 2014')
+      ], 'Isotopes, teeth and Arctic nests agree: hadrosaurs were *residents*, even through the polar winter', 5))
     ]),
 
     /* ================================================================ 4 CERATOPSIANS */
@@ -598,13 +571,11 @@
 
     slide('synth-cer', 'Ceratopsians: synthesis', 1, 4, 'Synthesis', [
       at(FULL, synth([
-        S('knapp18-fig1.jpg', '*Diversity* · ornament changes fastest · Knapp 2018'),
-        S('nab23-fig8.jpg', '*Anatomy* · beak and slicing jaws · Nabavizadeh 2023', [0, 0, 1, 0.5]),
-        S('hone16-fig4.jpg', '*Anatomy* · frills grow late and fast · Hone 2016'),
-        S('far09-fig1.jpg', '*Behaviour* · horn-locking injuries · Farke 2009'),
-        S('chiba15-fig2.jpg', '*Behaviour* · died together in herds · Chiba 2015', [0, 0, 1, 0.5]),
-        S('bell25-fig2.jpg', '*Behaviour* · walked together · Bell 2025', [0, 0, 1, 0.5])
-      ], 'Horns and frills were *social signals and weapons*, in animals that lived in *herds*', 3))
+        S('knapp18-fig1.jpg', '*Diversity* · neighbours no more different: not ID tags · Knapp 2018'),
+        S('hone16-fig4.jpg', '*Growth* · frills appear late and grow fast: signs of maturity · Hone 2016'),
+        S('trike-ontogeny.jpg', '*Growth* · horns reshape as the animal matures · Evanson'),
+        S('far09-fig1.jpg', '*Injuries* · on the frill, where locked horns would strike · Farke 2009')
+      ], 'Not species labels: horns and frills were *adult signals* and *weapons* used on rivals', 4))
     ]),
 
     /* ================================================================ wrap-up */
@@ -615,7 +586,7 @@
         S('pp/stegosaurus.svg', '*Stegosaurs* · plates to show, spikes to hit'),
         S('pp/ankylosaurus.svg', '*Ankylosaurs* · armour for predators, clubs for rivals'),
         S('pp/parasaurolophus.svg', '*Hadrosaurs* · chewers in colonies, year-round residents'),
-        S('pp/triceratops.svg', '*Ceratopsians* · signals and weapons, in herds')
+        S('pp/triceratops.svg', '*Ceratopsians* · adult signals and weapons')
       ], 'The plant-eaters\' answers to *predators* and to *each other*', 3))
     ])
   ];
