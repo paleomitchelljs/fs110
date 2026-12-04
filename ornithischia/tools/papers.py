@@ -25,6 +25,8 @@ P = {
     'arb09':   'arbour2009-tailclub.pdf',                             # Arbour 2009, tail-club impact forces (CC BY)
     'arb17':   'arbour2017-zuul.pdf',                                 # Arbour & Evans 2017, Zuul (CC BY)
     'arb22':   'rsbl.2022.0404.pdf',                                  # Arbour, Zanno & Evans 2022, Zuul flank injuries
+    'arb15':   'arbour2015-clubs.pdf',                                # Arbour & Currie 2015, tail clubs stepwise (J Anat)
+    'rav17':   'raven2017-stegophylo.pdf',                            # Raven & Maidment 2017, stegosaur phylogeny (accepted preprint)
     'bou18':   'bourke2018-airways.pdf',                              # Bourke et al. 2018, ankylosaur nasal airways (CC BY)
     'bro17':   'brown2017-boreal.pdf',                                # Brown et al. 2017, Borealopelta colour (CC BY-NC-ND)
     'bro20':   'brown2020-gut.pdf',                                   # Brown et al. 2020, Borealopelta gut contents (CC BY)

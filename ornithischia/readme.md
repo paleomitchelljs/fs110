@@ -9,11 +9,11 @@ Engine copied from `../sauropod/giants` (deck.js and the util, intro, walk, fact
 ## Order
 
 1. **The bird-hipped dinosaurs** (~1 session). Hip and beak · family tree (built in four steps) · eight body plans · origin (silesaurs?) · time and place (level 2) · chewing · four legs, three times · scales and filaments · eggs and growth (level 2) · synthesis. Then the small groups: **heterodontosaurs** (tree, *Heterodontosaurus*, teeth, *Tianyulong*, synthesis), **small bipeds** (level 2), **pachycephalosaurs** (tree, four genera, growing a dome, dome structure, wounds, synthesis).
-2. **Thyreophorans** (~1 session). Tree · early armour · **stegosaurs** (four genera, Sophie, plates, thagomizer, synthesis) · **ankylosaurs** (six genera, *Borealopelta*, countershading, last meal, nose, tail club, *Zuul*, feeding height (level 2), synthesis).
-3. **Ornithopods and hadrosaurs** (~1 session). Tree · six ornithopods · *Iguanodon* · *Tenontosaurus* as prey (level 2) · eight hadrosaurs · dental battery · diet · crests · mummies · *Maiasaura* · fed at the nest? · herds · migration? · Arctic residents · farthest north (level 2) · synthesis.
+2. **Thyreophorans** (~1 session). Tree · early armour · **stegosaurs** (four genera, Sophie, plates, thagomizer, synthesis) · **ankylosaurs** (six genera, *Borealopelta*, countershading, last meal, nose, tail club, building a club, *Zuul*, feeding height (level 2), synthesis).
+3. **Ornithopods and hadrosaurs** (~1 session). Tree · six ornithopods · *Iguanodon* · *Tenontosaurus* as prey (level 2) · eight hadrosaurs · dental battery · diet · crests · mummies · Dakota · making a mummy · *Maiasaura* · fed at the nest? · herds · migration? · Arctic residents · farthest north (level 2) · synthesis.
 4. **Ceratopsians** (~1 session). Tree · four early ceratopsians · *Psittacosaurus* · *Psittacosaurus* as prey (level 2) · babysitter? · *Protoceratops* frills · nest of young (level 2) · eight ceratopsids · horns and frills · Laramidia (level 2) · slicing jaws · why ornaments? · horn fights · growing horns · mass deaths · tracks · synthesis. Then one line per group.
 
-68 slides at level 1, 77 at level 2.
+71 slides at level 1, 80 at level 2.
 
 ## Take-aways, one per group
 
@@ -75,6 +75,7 @@ The 25 papers you supplied, plus 23 I fetched (all open access or author/institu
 | arb09 | Arbour 2009, tail-club impact forces, *PLoS ONE* | journal (CC BY) |
 | arb17 | Arbour & Evans 2017, *Zuul*, *R Soc Open Sci* | PMC (CC BY) |
 | bou18 | Bourke et al. 2018, ankylosaur nasal airflow, *PLoS ONE* | journal (CC BY) |
+| arb15 | Arbour & Currie 2015, tail clubs built stepwise, *J Anat* | you supplied |
 | bro17 | Brown et al. 2017, *Borealopelta*, *Curr Biol* | Univ. Bristol repository (CC BY-NC-ND) |
 | bro20 | Brown et al. 2020, *Borealopelta* stomach contents, *R Soc Open Sci* | PMC (CC BY) |
 | chin17 | Chin et al. 2017, crustaceans in hadrosaur coprolites, *Sci Rep* | PMC (CC BY) |
@@ -90,6 +91,7 @@ The 25 papers you supplied, plus 23 I fetched (all open access or author/institu
 | mal13 | Mallon & Anderson 2013, skull ecomorphology, *PLoS ONE* | journal (CC BY) |
 | mal14 | Mallon & Anderson 2014, tooth wear, *PLoS ONE* | journal (CC BY) |
 | pet13 | Peterson, Dischler & Longrich 2013, pachycephalosaur lesions, *PLoS ONE* | journal (CC BY) |
+| rav17 | Raven & Maidment 2017, stegosaur phylogeny, *Palaeontology* (accepted preprint, no figures) | you supplied |
 | sai15 | Saitta 2015, *Stegosaurus* plate dimorphism, *PLoS ONE* | journal (CC BY) |
 | sam10 | Sampson et al. 2010, *Kosmoceratops*, *Utahceratops*, *PLoS ONE* | journal (CC BY) |
 | ser12 | Sereno 2012, Heterodontosauridae monograph, *ZooKeys* | PMC (CC BY) |
@@ -145,6 +147,7 @@ Slide ids are in brackets.
 - [gut] Brown et al. 2020: 88% leaf tissue, 85% of that ferns, few cycads, almost no conifers, plus charcoal: picky low browsing, maybe on regrowth after fire.
 - [nose] Bourke et al.: the looping nasal passages save 65% (*Panoplosaurus*) to 84% (*Euoplocephalus*) of the heat in a breath, like turbinates.
 - [club] Arbour 2009: the tail swung about 100° sideways; big knobs could break bone, small ones probably not.
+- [club-steps] Arbour & Currie 2015: the handle (stiff, overlapping tail vertebrae) came first, by ~122 Ma in *Liaoningosaurus*; the knob came later, first in Campanian Asia (*Pinacosaurus*). Knobs then grew from ~15 cm to ~60 cm wide by the latest Cretaceous. A weapon assembled in steps, not all at once.
 - [zuul] Arbour et al. 2022: *Zuul*'s damaged armour is on the flanks near the hips, where a rival's swung club would land. The club also grows late, and its size varies a lot: both point to sexual selection. It could still be used on a predator.
 - [niches] (level 2) Mallon & Anderson: six to eight big herbivores lived together in Dinosaur Park; skull shape suggests they fed at different heights, ankylosaurs lowest.
 - [synth-anky] The point: two pressures, predators (armour, countershading) and rivals (clubs).
@@ -157,7 +160,9 @@ Slide ids are in brackets.
 - [battery] Hundreds of teeth in columns, worn into one grinding surface. Erickson et al. 2012 (not in the folder) found six tissues in hadrosaur teeth, more complex than mammal molars. Nabavizadeh: the strong bite moves to the back.
 - [diet] Mallon & Anderson: niche partitioning by height. Chin et al.: multi-litre coprolites of fungus-rotted conifer wood with crustacean shell fragments in at least 10 of 15; protein and calcium, probably seasonal (egg-laying).
 - [crests] The crest holds the nasal tubes. Farke et al.: the crest and tubes grow with the animal; a baby *Parasaurolophus* has only a small bump. Sound (resonance) and display are the usual readings; both need adults.
-- [mummy] "Mummies" are skin rendered in sediment, not tissue. Sereno et al. 2025: a fleshy crest and spike row down the back, and hooves on the feet. Drumheller et al.: scavenging and drying, not miraculous burial, can preserve skin.
+- [mummy] The AMNH mummy (1908) and five more from one small patch of Wyoming's Lance Formation, the "mummy zone" (Sereno et al. 2025), including a *Triceratops* and a *T. rex*. Sereno: a fleshy crest down the neck and back, a single row of spikes on the tail, and hooves on the hind feet.
+- [dakota] "Dakota" (NDGS 2000), an *Edmontosaurus* from the Hell Creek of North Dakota, found by Tyler Lyson as a teenager in 1999. Skin over the arm, hand, legs and tail, wrinkled and deflated. The hand is wrapped like a mitten and ends in a hoof-like nail. Drumheller et al. 2022 found the first bite marks ever seen in dinosaur skin: crocodyliform punctures (the notched, bisected marks only croc teeth make) on the forearm, and tears on the tail that may be claw marks (a croc, *Dakotaraptor* or a young *T. rex*).
+- [mummify] Old idea: mummies need fast burial *and* drying, two things that do not go together. Drumheller et al.: scavengers opened the body, gas and fluid drained, insects and microbes cleared the insides, and the deflated skin dried over the bones before burial. Sereno et al.: in the Wyoming mummies no skin is left at all; a clay film under 1 mm thick formed on the skin's surface and kept its shape in the sand. Either way a "mummy" is a cast or a husk, not soft tissue.
 - [maia] *Maiasaura*: nesting grounds with many nests. Woodward et al.: 89.9% died in year one, then a stable adult life; 36% of adult mass by age 3.
 - [care] Bert et al.: newborns' aerobic scope matches altricial birds; they stayed in the nest 40–75 days. Hunter & Janis: nestlings' teeth show more crushing wear than adults', as if adults brought softer, richer food. Two lines, both point to care.
 - [herds] Paik et al.: several ornithopod trackways, side by side, all made at nearly the same time (the same skin texture in every print), with one theropod alongside.
@@ -194,8 +199,6 @@ Papers I could not get without a subscription (or that sat behind bot checks), a
 - **Varricchio, Martin & Katsura 2007** (*Proc R Soc B* 274:1361), *Oryctodromeus* burrow. Free on the Royal Society site, but it blocks automated downloads.
 - **Butler et al. 2010** (*Proc R Soc B* 277:375), *Fruitadens*, the smallest ornithischian. Same block.
 - **Barrett, Evans & Campione 2015** (*Biol Lett* 11:20150229), evolution of dinosaur skin and filaments. Same block.
-- **Arbour & Currie 2015** (*J Anat* 227:514), tail club evolution (handle first, then knob).
-- **Raven & Maidment 2017** (*Palaeontology* 60:401), stegosaur phylogeny.
 - **Horner & Makela 1979** (*Nature*), the original *Maiasaura* nesting paper.
 - **McWhinney et al. 2001** / **Carpenter et al. 2005**, stegosaur spike injuries and the *Allosaurus* vertebra.
 - **Hayashi et al. 2010** (*Acta Palaeontol Pol* 55:213), ankylosaur armour histology: the download came back truncated (2 pages).

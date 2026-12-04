@@ -42,7 +42,8 @@ FIGS = {
     'mal14-fig9': ('mal14', 9),
     'chin17-fig2': ('chin17', 2),
     'far13-fig4': ('far13', 4), 'far13-fig11': ('far13', 11),
-    'dru22-fig2': ('dru22', 2),
+    'dru22-fig2': ('dru22', 2), 'dru22-fig3': ('dru22', 3), 'dru22-fig5': ('dru22', 5),
+    'dru22-fig8': ('dru22', 8), 'dru22-fig10': ('dru22', 10),
     'bert-fig4': ('bert', 4),
     # 4 ceratopsians
     'vin16-fig1': ('vin16', 1), 'vin16-fig3': ('vin16', 3), 'vin16-fig4': ('vin16', 4),

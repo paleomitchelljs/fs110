@@ -335,6 +335,15 @@
       at(RIGHT, facts([['~100°', 'side-to-side swing', 3], ['big knobs', 'enough force to break bone', 3], ['small knobs', 'not enough', 3]], [3]))
     ]),
 
+    slide('club-steps', 'Building a club', 1, 3, 'Handle first, knob later', [
+      at(LEFT, pic([V('arb15-fig4.jpg', 'No club (orange), handle only (green), handle and knob (blue) · Arbour & Currie 2015 Fig 4', 0)])),
+      at(RIGHT, facts([
+        ['handle', 'stiffened tail vertebrae first, ~122 Ma (_Liaoningosaurus_)', 1],
+        ['knob', 'added later: Campanian Asia (_Pinacosaurus_)', 2],
+        ['15 → 60 cm', 'knobs grew bigger toward the end of the Cretaceous', 3]
+      ]))
+    ]),
+
     slide('zuul', 'Zuul', 1, 5, 'Fighting each other', [
       at(LT, pic([V('zuul-rom.jpg', '_Zuul crurivastator_, Royal Ontario Museum · Montanoceratops, ' + CC, 0)])),
       at(LB, pic([V('arb17-fig7.jpg', 'The _Zuul_ tail club beside other ankylosaurines · Arbour & Evans 2017 Fig 7', 1)], [1])),
@@ -413,9 +422,26 @@
 
     slide('mummy', 'Mummies', 1, 4, 'Mummies', [
       at(LEFT, pic([V('edmonto-mummy.jpg', 'The AMNH _Edmontosaurus_ “mummy”: skin over the neck · Osborn 1912, ' + CC, 0),
-        V('dru22-fig2.jpg', 'Skin on another _Edmontosaurus_, “Dakota” · Drumheller et al. 2022 Fig 2', 1)])),
-      at(RIGHT, pic([V('ser25-fig2.jpg', 'A crest and a row of spikes down the back · Sereno et al. 2025 Fig 2', 2),
+        V('ser25-fig1.jpg', 'Wyoming’s “mummy zone”: six mummies within 10 km, including _Triceratops_ and _T. rex_ · Sereno et al. 2025 Fig 1', 1)])),
+      at(RIGHT, pic([V('ser25-fig2.jpg', 'A fleshy crest down the neck and back, a row of spikes on the tail · Sereno et al. 2025 Fig 2', 2),
         V('ser25-fig3.jpg', 'Hooves on the hind feet · Sereno et al. 2025 Fig 3', 3)], [2, 3]))
+    ]),
+
+    slide('dakota', 'Dakota', 1, 4, 'Dakota', [
+      at(LEFT, pic([V('dru22-fig2.jpg', '“Dakota”, _Edmontosaurus_, Hell Creek, North Dakota: skin preserved in red · Drumheller et al. 2022 Fig 2', 0),
+        V('dru22-fig3.jpg', 'Dried, wrinkled skin; the hand wrapped like a mitten, ending in a hoof-like nail (n) · Drumheller et al. 2022 Fig 3', 1)])),
+      at(RIGHT, pic([V('dru22-fig5.jpg', 'Bite punctures in the arm skin and a crocodile-type bite on the bone · Drumheller et al. 2022 Fig 5', 2),
+        V('dru22-fig8.jpg', 'Tears in the tail skin, maybe from claws · Drumheller et al. 2022 Fig 8', 3)], [2, 3]))
+    ]),
+
+    slide('mummify', 'Making a mummy', 1, 4, 'Making a mummy', [
+      at(TOP, pic([V('dru22-fig10.jpg', 'Scavengers open the body (A), insects and microbes clear it out (B), the skin dries over the bones (C) · Drumheller et al. 2022 Fig 10', 0)])),
+      at(BL, facts([
+        ['bitten', 'crocodile bites on the arm: the first wounds in dinosaur skin', 1],
+        ['deflated', 'gas and fluid leak out; the skin dries and drapes over bone', 1],
+        ['< 1 mm', 'Wyoming mummies: the “skin” is a clay film on sand, no tissue left', 2]
+      ], [1, 2])),
+      at(BR, pic([V('ser25-fig4.jpg', 'Tail spikes in cross-section: a thin clay layer (ct) traces the skin · Sereno et al. 2025 Fig 4', 2)], [2]))
     ]),
 
     slide('maia', 'Maiasaura', 1, 4, 'Good mother lizard', [

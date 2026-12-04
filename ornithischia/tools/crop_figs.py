@@ -42,6 +42,9 @@ FIGS = {
     # 3 ornithopods
     'ser25-fig2':  ('ser25', 12, (0.03, 0.04, 0.93, 0.73)),   # midline crest and spike row
     'ser25-fig3':  ('ser25', 14, (0.03, 0.02, 0.93, 0.73)),   # hooves
+    'ser25-fig1':  ('ser25', 11, (0.06, 0.08, 0.93, 0.49)),  # mummy zone map
+    'ser25-fig4':  ('ser25', 15, (0.06, 0.10, 0.93, 0.565)),  # clay template
+    'arb15-fig4':  ('arb15', 7, (0.10, 0.278, 0.92, 0.825)),  # tail club built stepwise, on the tree
     'woo15-fig2':  ('woo15', 9, (0.08, 0.05, 0.97, 0.8)),    # Maiasaura growth curves
     'woo15-fig6':  ('woo15', 14, (0.08, 0.05, 0.75, 0.35)),   # survivorship
     'hj26-fig1':   ('hj26', 2, (0.03, 0.06, 0.5, 0.305)),     # Maiasaura adult and young
