@@ -136,7 +136,7 @@
       [V('nab16-fig10.jpg', 'Jaw muscles in thyreophorans: stegosaurs, ankylosaurs · Nabavizadeh 2016 Fig 10', 1),
         V('nab16-fig12.jpg', 'Jaw muscles in pachycephalosaurs and ceratopsians · Nabavizadeh 2016 Fig 12', 2)]),
 
-    two('quad', 'Four legs', 1, 4, 'Four legs, three times',
+    two('quad', 'Four legs', 1, 4, 'Four-legged walking evolved three times',
       [V('mb12-fig1.jpg', 'Quadrupedality arose at least three times; numbers are the changes on each branch · Maidment & Barrett 2012 Fig 1', 0)],
       [V('mb12-fig2.jpg', 'Shoulders and hips: a biped (a, d), a stegosaur (b, e), a hadrosaur (c, f) · Maidment & Barrett 2012 Fig 2', 1),
         V('mb12-fig3.jpg', 'Different stances, different predicted trackways · Maidment & Barrett 2012 Fig 3', 2)]),
@@ -218,7 +218,7 @@
         S('sni11-fig1.jpg', '*Structure* · dense dome, like a head-butting duiker · Snively 2011'),
         S('sni11-fig12.jpg', '*Model* · a head-on strike is survivable · Snively 2011'),
         S('pet13-fig5.jpg', '*Injuries* · at the dome top; none on flat heads · Peterson 2013')
-      ], 'The dome was a *weapon used on each other*, grown only as adults', 4))
+      ], 'The dome was a *weapon used against each other*', 4))
     ]),
 
     /* ================================================================ 2 THYREOPHORANS */
@@ -264,7 +264,7 @@
         S('sai15-fig1.jpg', '*Variation* · two plate shapes, no in-betweens · Saitta 2015'),
         S('mal11-fig2.jpg', '*Model* · a swung spike punctures and breaks bone · Mallison 2011'),
         S('thagomizer-carpenter.jpg', '*Injury* · an _Allosaurus_ bone with a spike-shaped hole · Carpenter')
-      ], 'Plates to be *seen*, spikes to *hit* predators', 4))
+      ], 'Plates for *display*, spikes for *defense*', 4))
     ]),
 
     /* ---------------------------------------------------------- ankylosaurs */

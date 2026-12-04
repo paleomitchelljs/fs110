@@ -23,8 +23,8 @@ FIGS = {
     'mb12-fig1':   ('mb12', 4, (0.02, 0.06, 0.97, 0.34)),     # quadrupedality evolved several times
     'mb12-fig2':   ('mb12', 5, (0.03, 0.05, 0.97, 0.452)),    # girdles and limbs
     'mb12-fig3':   ('mb12', 6, (0.03, 0.05, 0.97, 0.385)),    # stances and predicted trackways
-    'nab16-fig9':  ('nab16', 12, (0.06, 0.535, 0.98, 0.85)), # bite force mapped on the tree
-    'nab16-fig10': ('nab16', 15, (0.06, 0.1, 0.95, 0.598)),  # thyreophoran jaw muscles
+    'nab16-fig9':  ('nab16', 12, (0.06, 0.475, 0.95, 0.85)), # bite force mapped on the tree
+    'nab16-fig10': ('nab16', 15, (0.06, 0.1, 0.95, 0.658)),  # thyreophoran jaw muscles
     'nab16-fig12': ('nab16', 18, (0.06, 0.09, 0.48, 0.65)),   # marginocephalian jaw muscles
     'god14-fig1':  ('god14', 2, (0.03, 0.235, 0.97, 0.615)),    # Kulindadromeus skeleton
     'god14-fig2':  ('god14', 3, (0.07, 0.42, 0.97, 0.87)),    # scales and filaments
