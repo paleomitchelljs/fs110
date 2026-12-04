@@ -22,3 +22,6 @@ maniraptora/*/papers/
 
 # Python bytecode
 __pycache__/
+
+# Ornithischian reference papers stay local.
+ornithischia/papers/
