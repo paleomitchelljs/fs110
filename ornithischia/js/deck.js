@@ -21,7 +21,7 @@
  */
 (function (root) {
   'use strict';
-  const W = 1600, H = 900, STORE = 'orn-v1', THEME = 'abel-theme', SESSION = 50, SLACK = 4;
+  const W = 1600, H = 900, STORE = root.DECK_STORE || 'orn-v1', THEME = 'abel-theme', SESSION = 50, SLACK = 4;
   const $ = (s) => document.querySelector(s);
   const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
